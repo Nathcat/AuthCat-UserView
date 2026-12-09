@@ -1,7 +1,7 @@
 <script lang="ts">
   import { goto } from "$app/navigation";
   import type { PageProps } from "./$types";
-  import Profilepicture from "$lib/nathcat.net/Profilepicture.svelte";
+  import Profilepicture from "@kitty-committee/authcat-oauth-svelte/Profilepicture.svelte";
 
   let { data }: PageProps = $props();
 </script>

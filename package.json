@@ -23,6 +23,7 @@
     "vite": "^8.0.16"
   },
   "dependencies": {
+    "@kitty-committee/authcat-oauth-svelte": "0.0.5",
     "@types/better-sqlite3": "^9.6.0",
     "better-sqlite3": "^13.0.3",
     "sqlite": "^5.1.1",
