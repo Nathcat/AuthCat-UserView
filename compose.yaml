@@ -1,0 +1,11 @@
+services:
+  server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file: .env
+    environment:
+      HOST: "0.0.0.0"
+      PORT: 5375
+    ports:
+      - 80:5375

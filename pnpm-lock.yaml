@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@kitty-committee/authcat-oauth-svelte':
-        specifier: 0.0.5
-        version: 0.0.5(svelte@5.57.0)
+        specifier: 0.1.0
+        version: 0.1.0(svelte@5.57.0)
       '@types/better-sqlite3':
         specifier: ^9.6.0
         version: 9.6.0
@@ -70,8 +70,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@kitty-committee/authcat-oauth-svelte@0.0.5':
-    resolution: {integrity: sha512-ivjUpj9qnld28bSauOq8fvPPkYSaOvOSZkuM6Bb8Q7jpKkhpg1fx9BFZytaON6G6q84jMpZpVh984XM8tX1hXA==}
+  '@kitty-committee/authcat-oauth-svelte@0.1.0':
+    resolution: {integrity: sha512-HvAOfl15Z9SJOYe7Mv5qjSR+4Enwpcdw9xlTR50fyh9U4J69zlxsu6FlBBOWpmtV4a9qL0J9/bLVuNUOXNglLw==}
     peerDependencies:
       svelte: ^5.0.0
 
@@ -800,7 +800,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@kitty-committee/authcat-oauth-svelte@0.0.5(svelte@5.57.0)':
+  '@kitty-committee/authcat-oauth-svelte@0.1.0(svelte@5.57.0)':
     dependencies:
       '@types/better-sqlite3': 9.6.0
       better-sqlite3: 13.0.3
